@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>A to Z 학원 | 졸업 축하해요</title>
+<meta name="description" content="학교별 시험 준비와 겨울방학 수학·영어 공부 가이드">
+<meta property="og:title" content="A to Z 학원 | 졸업 축하해요"><meta property="og:description" content="학교별 시험 준비 · 겨울방학 공부 가이드">
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#f4f7fb;color:#1b2430;font-family:'Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR','Noto Sans CJK KR',sans-serif;font-size:17px;line-height:1.6;word-break:keep-all;overflow-wrap:break-word}
+button,a{font:inherit;color:inherit;text-decoration:none;-webkit-tap-highlight-color:transparent}
+button{cursor:pointer}
+:focus-visible{outline:3px solid #e8743b;outline-offset:2px}
+header{background:#1f4e79;color:#fff;padding:30px 20px 48px}
+.in,main{max-width:520px;margin:0 auto}
+header p{margin:0;color:#d3e1ef}
+h1{font-size:27px;line-height:1.35;margin:4px 0 8px;letter-spacing:-.02em}
+main{padding:0 16px 120px}
+#home{margin-top:-26px}
+.go{display:flex;align-items:center;gap:14px;width:100%;text-align:left;background:#fff;border:1px solid #dde4ee;border-radius:14px;padding:18px 16px;margin-bottom:10px;min-height:84px}
+.go:active{background:#eef4fa}
+.go .t{flex:1}.go b{display:block;font-size:18px;line-height:1.4}
+.go small{display:block;color:#5b6879;font-size:15px;line-height:1.45;margin-top:2px}
+.tag{flex:none;width:56px;height:56px;border-radius:12px;display:grid;place-items:center;font-weight:800;font-size:15px;line-height:1.25;text-align:center;background:#e4edf6;color:#1f4e79}
+.go.main .tag{background:#c9541c;color:#fff}
+.go i{flex:none;width:9px;height:9px;border:solid #8a97a8;border-width:2px 2px 0 0;transform:rotate(45deg);margin-right:4px}
+.addr{color:#5b6879;font-size:15px;margin:22px 4px}
+.back{background:none;border:0;padding:14px 4px;color:#1f4e79;font-weight:700;min-height:48px}
+h2{font-size:25px;line-height:1.35;margin:4px 0 8px;letter-spacing:-.02em}
+h3{font-size:19px;line-height:1.4;margin:0 0 8px}
+.lead{margin:0 0 18px;color:#3d4a5b}
+.box{background:#fff;border:1px solid #dde4ee;border-radius:14px;padding:18px;margin-bottom:12px}
+.box p{margin:0 0 10px}.box p:last-child{margin-bottom:0}
+.big{display:flex;align-items:baseline;gap:10px;font-weight:800;color:#c9541c;font-size:34px;line-height:1.2;margin-bottom:8px}
+.big span{color:#8a97a8;font-size:24px}
+table{width:100%;border-collapse:collapse;font-size:16px}
+td,th{padding:9px 4px;border-bottom:1px solid #e6ebf2;text-align:left;vertical-align:top}
+th{font-weight:700;color:#5b6879;font-size:14px}tr:last-child td{border-bottom:0}
+td:last-child,th:last-child{text-align:right;white-space:nowrap;font-weight:700}
+.wk td:first-child{white-space:nowrap;font-weight:700;color:#1f4e79;padding-right:14px}.wk td:last-child{text-align:left;white-space:normal;font-weight:400}
+label{display:flex;gap:12px;padding:11px 0;border-bottom:1px solid #e6ebf2;cursor:pointer}
+label:last-of-type{border:0}
+input{flex:none;width:22px;height:22px;margin:3px 0 0;accent-color:#1f4e79}
+.res{background:#e4edf6;border-radius:10px;padding:12px 14px;margin-top:8px!important;font-weight:700;color:#1f4e79}
+.src{font-size:14px;color:#5b6879;margin:14px 4px}
+.bar{position:fixed;left:0;right:0;bottom:0;background:#fff;border-top:1px solid #dde4ee;padding:10px 16px calc(10px + env(safe-area-inset-bottom))}
+.bar div{max-width:520px;margin:0 auto;display:flex;gap:8px}
+.bar a,.bar button{flex:1;display:grid;place-items:center;min-height:52px;border-radius:12px;font-weight:700;border:1px solid #1f4e79;background:#fff;color:#1f4e79}
+.bar .n{background:#1f4e79;color:#fff;flex:1.5}
+#msg{position:fixed;left:16px;right:16px;bottom:96px;max-width:488px;margin:0 auto;background:#1b2430;color:#fff;border-radius:12px;padding:14px 16px;text-align:center}
+.seg{display:flex;gap:6px;margin-bottom:8px}
+.seg button{flex:1;min-height:48px;padding:0 2px;border:1px solid #c5d0dd;border-radius:10px;background:#fff;color:#3d4a5b;font-size:16px;font-weight:700;white-space:nowrap}
+.seg [aria-pressed=true]{background:#1f4e79;border-color:#1f4e79;color:#fff}
+.seg+div:not(.seg){margin-top:14px}
+.key{font-size:21px;font-weight:800;line-height:1.4;color:#c9541c}
+.mix{height:16px;border-radius:8px;background:#c3d4e6;overflow:hidden}.mix span{display:block;height:100%;background:#1f4e79}
+.box .mixl{display:flex;justify-content:space-between;font-size:15px;margin:6px 0 8px}.mixl b{color:#1f4e79}
+.st{list-style:none;margin:0;padding:0}.st li{display:flex;gap:12px;padding:12px 0;border-bottom:1px solid #e6ebf2}.st li:last-child{border:0;padding-bottom:0}
+.must{border:2px solid #1f4e79}.must h3{font-size:21px;color:#1f4e79}.st b{font-size:18px}
+.st span{flex:none;width:30px;height:30px;border-radius:50%;background:#1f4e79;color:#fff;font-weight:700;font-size:16px;line-height:30px;text-align:center}
+.st p{margin:2px 0 0;font-size:16px;color:#3d4a5b}
+#mid .seg,#mid .todo{display:none}/* 중등 학교별 내용이 들어오면 이 줄 삭제 */
+.todo{border:2px dashed #c9a23a;background:#fffaea}
+[hidden]{display:none!important}
+</style></head><body>
+<header id="top"><div class="in"><p>인천 효성동 A to Z 학원</p><h1>졸업 축하해요!<br>새 학교 시험, 미리 준비해요</h1><p>1분이면 읽는 짧은 안내입니다.</p></div></header>
+<main>
+<section id="home">
+<button class="go main" data-to="mid"><span class="tag">중학교</span><span class="t"><b>중학교 시험, 이렇게 준비하세요</b><small>첫 시험 시기와 달라지는 평가</small></span><i></i></button>
+<button class="go main" data-to="high"><span class="tag">고등<br>학교</span><span class="t"><b>고등학교 시험, 이렇게 준비하세요</b><small>효성고 · 작전여고 · 계산여고 · 안남고</small></span><i></i></button>
+<button class="go main" data-to="win"><span class="tag">겨울<br>방학</span><span class="t"><b>겨울방학 공부 가이드</b><small>예비중1 · 예비고1, 수학과 영어</small></span><i></i></button>
+<button class="go " data-link="blog"><span class="tag">블로그</span><span class="t"><b>학교별 시험지 분석</b><small>시험이 끝나면 직접 풀고 씁니다</small></span><i></i></button>
+<button class="go " data-link="insta"><span class="tag">인스타</span><span class="t"><b>학원 소식 보기</b><small>@a_to_z_academy0115</small></span><i></i></button>
+<p class="addr">인천 계양구 안남로572번길 16, 2층<br>교육문의 032-221-2305</p>
+</section>
+<section id="mid" hidden>
+<button class="back" data-to="home">← 처음으로</button>
+<h2>중학교 시험,<br>이렇게 준비하세요</h2>
+<p class="lead">예비중1 학생과 학부모님을 위한 미니 가이드</p>
+<div class="seg" data-seg="mid"><button aria-pressed="true">효성중</button><button aria-pressed="false">명현중</button><button aria-pressed="false">북인천여중</button></div>
+<div class="seg" data-seg="mid"><button aria-pressed="true">영어</button><button aria-pressed="false">수학</button></div>
+<div data-pane="mid:효성중:영어" hidden>
+<div class="box todo"><h3>효성중 영어 시험</h3><p>선생님이 주신 분석 내용을 넣을 자리입니다.</p></div>
+</div>
+<div data-pane="mid:효성중:수학" hidden>
+<div class="box todo"><h3>효성중 수학 시험</h3><p>선생님이 주신 분석 내용을 넣을 자리입니다.</p></div>
+</div>
+<div data-pane="mid:명현중:영어" hidden>
+<div class="box todo"><h3>명현중 영어 시험</h3><p>선생님이 주신 분석 내용을 넣을 자리입니다.</p></div>
+</div>
+<div data-pane="mid:명현중:수학" hidden>
+<div class="box todo"><h3>명현중 수학 시험</h3><p>선생님이 주신 분석 내용을 넣을 자리입니다.</p></div>
+</div>
+<div data-pane="mid:북인천여중:영어" hidden>
+<div class="box todo"><h3>북인천여중 영어 시험</h3><p>선생님이 주신 분석 내용을 넣을 자리입니다.</p></div>
+</div>
+<div data-pane="mid:북인천여중:수학" hidden>
+<div class="box todo"><h3>북인천여중 수학 시험</h3><p>선생님이 주신 분석 내용을 넣을 자리입니다.</p></div>
+</div>
+<div class="box"><h3>첫 시험은 보통 2학기입니다</h3><p>중1 1학기는 자유학기라 중간·기말고사를 보지 않는 학교가 대부분입니다. 그래서 1학기에 마음을 놓았다가 2학기에 처음 시험지를 받고 당황하는 경우가 많습니다.</p><p><b>1학기는 쉬는 학기가 아니라 준비하는 학기입니다.</b></p></div>
+<div class="box"><h3>2027년 중1부터 쓰는 문제가 늘어납니다</h3><div class="big"><span>40%</span><span>→</span>60%</div><p>인천시교육청은 논·서술형 평가 비중을 2027학년도 중1부터 60%로 높이고, 이후 학년을 넓혀 갈 계획입니다. 2027년 3월에 입학하는 학생들이 첫 학년입니다.</p><p>답을 고르는 연습만으로는 부족하고, 문장으로 써 보는 연습이 필요합니다.</p></div>
+<div class="box"><h3>첫 시험 4주 계획</h3><table class="wk">
+<tr><td>4주 전</td><td>시험 범위 확인, 교과서 한 번 읽기</td></tr>
+<tr><td>3주 전</td><td>과목별 개념 정리, 영어 본문 단어 외우기</td></tr>
+<tr><td>2주 전</td><td>문제 풀기, 서술형 답안 직접 써 보기</td></tr>
+<tr><td>1주 전</td><td>틀린 문제만 다시 풀기, 학교 프린트 확인</td></tr></table></div>
+<div class="box" data-check="mid"><h3>지금 우리 아이는?</h3>
+<label><input type="checkbox">초등 필수 영단어를 철자까지 쓸 수 있다</label>
+<label><input type="checkbox">영어 문장 하나를 스스로 만들 수 있다</label>
+<label><input type="checkbox">수학 풀이 과정을 글로 남긴다</label>
+<label><input type="checkbox">하루 30분 이상 혼자 앉아서 공부한다</label>
+<label><input type="checkbox">틀린 문제를 다시 풀어 본다</label><p class="res" aria-live="polite"></p></div>
+<p class="src">시험 시기와 비율은 학교와 과목에 따라 다를 수 있습니다. 입학 후 학교 평가 계획을 꼭 확인하세요. 논·서술형 확대: 인천시교육청 계획(2026년 10월 보도 기준)</p>
+</section>
+<section id="high" hidden>
+<button class="back" data-to="home">← 처음으로</button>
+<h2>고등학교 시험,<br>이렇게 준비하세요</h2>
+<p class="lead">학교와 과목을 골라 보세요.</p>
+<div class="seg" data-seg="high"><button aria-pressed="true">효성고</button><button aria-pressed="false">작전여고</button><button aria-pressed="false">계산여고</button><button aria-pressed="false">안남고</button></div>
+<div class="seg" data-seg="high"><button aria-pressed="true">영어</button><button aria-pressed="false">수학</button></div>
+<div data-pane="high:효성고:영어" hidden>
+<div class="box"><h3>효성고 영어</h3><p class="key">유의어, 반의어를 많이 외워야 합니다</p><div class="mix" role="img" aria-label="모의고사 약 70%, 교과서 약 30%"><span style="width:68%"></span></div><p class="mixl"><b>모의고사 약 70%</b><span>교과서 약 30%</span></p><table class="wk"><tr><td>범위</td><td>교과서 2개 과, 모의고사 19~21지문</td></tr><tr><td>변형</td><td>세 문항 중 두 문항꼴로 원문을 바꿔 냅니다</td></tr><tr><td>특징</td><td>단어를 비슷한말이나 반대말로 바꿔 놓아 외운 지문도 낯설게 보입니다</td></tr><tr><td>서술형</td><td>1문항. 편지나 의견을 길게 씁니다</td></tr></table></div>
+<div class="box must"><h3>효성고 영어, 이것만은 꼭</h3><ol class="st"><li><span>1</span><div><b>유의어와 반의어</b><p>지문 단어는 비슷한말, 반대말까지 한 묶음으로 외워야 합니다. 예) bridge 메우다 → reconcile 조정하다</p></div></li><li><span>2</span><div><b>바뀐 지문 읽기</b><p>해석을 외우는 데서 끝내지 말고, 문장이 바뀌어도 읽을 수 있어야 합니다.</p></div></li><li><span>3</span><div><b>긴 영작</b><p>교과서 주제로 80단어 정도는 스스로 쓸 수 있어야 합니다.</p></div></li></ol></div>
+</div>
+<div data-pane="high:효성고:수학" hidden>
+<div class="box"><h3>효성고 수학</h3><p class="key">뒷번호 문제가 등급을 가릅니다</p><table class="wk"><tr><td>특징</td><td>앞쪽은 기본 유형, 뒷번호 4문항에 22.5점이 걸려 있었습니다</td></tr></table></div>
+<div class="box must"><h3>효성고 수학, 이것만은 꼭</h3><ol class="st"><li><span>1</span><div><b>기본 유형 빠르고 정확하게</b><p>앞쪽 문제에서 시간을 아껴야 뒷번호를 풀 수 있습니다.</p></div></li><li><span>2</span><div><b>뒷번호 문제</b><p>4문항에 22.5점이 걸려 있었습니다. 어려운 문제를 답지 없이 끝까지 고민해 봐야 합니다.</p></div></li><li><span>3</span><div><b>시간 재고 풀기</b><p>뒷번호에 쓸 시간을 미리 정해 두고 연습해야 합니다.</p></div></li></ol></div>
+</div>
+<div data-pane="high:작전여고:영어" hidden>
+<div class="box"><h3>작전여고 영어</h3><p class="key">모의고사 범위가 넓습니다</p><div class="mix" role="img" aria-label="모의고사 97% 이상, 교과서 3% 이하"><span style="width:98%"></span></div><p class="mixl"><b>모의고사 97% 이상</b><span>교과서 3% 이하</span></p><table class="wk"><tr><td>범위</td><td>모의고사 23~35지문. 여러 해의 시험이 함께 들어갑니다</td></tr><tr><td>변형</td><td>네 문항 중 한 문항꼴. 원문 그대로가 더 많습니다</td></tr><tr><td>특징</td><td>기본 문제와 까다로운 문제의 구분이 뚜렷합니다. 까다로운 문제는 주로 어휘와 어법입니다</td></tr><tr><td>단답형</td><td>2문항. 알맞은 단어를 형태까지 맞춰 씁니다</td></tr></table></div>
+<div class="box must"><h3>작전여고 영어, 이것만은 꼭</h3><ol class="st"><li><span>1</span><div><b>모의고사 지문 전부 보기</b><p>범위가 넓어도 빠뜨리는 지문이 없어야 합니다. 원문 그대로 나오는 문제가 많습니다.</p></div></li><li><span>2</span><div><b>어휘와 어법</b><p>점수 차이는 여기서 납니다. 밑줄마다 맞고 틀린 이유를 말할 수 있어야 합니다.</p></div></li><li><span>3</span><div><b>단어 형태 바꾸기</b><p>단답형은 단어를 문장에 맞게 바꿔 써야 합니다. 예) inflexible → flexible</p></div></li></ol></div>
+</div>
+<div data-pane="high:작전여고:수학" hidden>
+<div class="box"><h3>작전여고 수학</h3><p class="key">교과서와 학습지에서 많이 나옵니다</p><table class="wk"><tr><td>특징</td><td>22문항 중 1~18번이 교과서와 학습지 유형이었습니다</td></tr></table></div>
+<div class="box must"><h3>작전여고 수학, 이것만은 꼭</h3><ol class="st"><li><span>1</span><div><b>교과서와 학습지 반복</b><p>22문항 중 18문항이 이 유형이었습니다. 빠짐없이 여러 번 풀어야 합니다.</p></div></li><li><span>2</span><div><b>틀린 문제 다시 풀기</b><p>답지 없이 혼자 풀 수 있을 때까지 다시 봐야 합니다.</p></div></li><li><span>3</span><div><b>19번 이후 문제</b><p>앞에서 실수하지 않고, 뒤쪽은 풀이를 끝까지 써 보는 연습이 필요합니다.</p></div></li></ol></div>
+</div>
+<div data-pane="high:계산여고:영어" hidden>
+<div class="box"><h3>계산여고 영어</h3><p class="key">예상에서 크게 벗어나지 않습니다</p><div class="mix" role="img" aria-label="모의고사 약 80%, 교과서 약 20%"><span style="width:80%"></span></div><p class="mixl"><b>모의고사 약 80%</b><span>교과서 약 20%</span></p><table class="wk"><tr><td>범위</td><td>교과서 1개 과, 모의고사 21~22지문. 범위를 일찍 알려 주는 편입니다</td></tr><tr><td>변형</td><td>중간 25문항 중 3문항, 기말 17문항으로 시험마다 차이가 있습니다</td></tr><tr><td>특징</td><td>영어 평균이 높은 편이라 실수 하나가 크게 느껴집니다</td></tr><tr><td>서답형</td><td>2문항. 핵심 문장과 단어를 정확히 씁니다</td></tr></table></div>
+<div class="box must"><h3>계산여고 영어, 이것만은 꼭</h3><ol class="st"><li><span>1</span><div><b>작년 기출</b><p>문제 구성이 작년과 비슷했던 학교입니다. 작년 시험지는 꼭 풀어 봐야 합니다.</p></div></li><li><span>2</span><div><b>어법</b><p>기말에 5문항이 나왔습니다. 문장에서 동사를 찾고 틀린 곳을 고칠 수 있어야 합니다.</p></div></li><li><span>3</span><div><b>핵심 문장 정확히 쓰기</b><p>평균이 높은 편이라 철자와 시제 실수 하나도 줄여야 합니다.</p></div></li></ol></div>
+</div>
+<div data-pane="high:계산여고:수학" hidden>
+<div class="box must"><h3>고등 수학, 이것만은 꼭</h3><ol class="st"><li><span>1</span><div><b>개념 안 보고 쓰기</b><p>공식과 뜻을 빈 종이에 쓸 수 있어야 문제에 쓸 수 있습니다.</p></div></li><li><span>2</span><div><b>교과서와 학교 프린트</b><p>학교 시험의 기본입니다. 한 문제도 빠뜨리지 않고 풀어야 합니다.</p></div></li><li><span>3</span><div><b>풀이 과정 쓰기</b><p>답만 맞히지 말고 과정을 끝까지 써야 실수가 줄어듭니다.</p></div></li></ol></div>
+</div>
+<div data-pane="high:안남고:영어" hidden>
+<div class="box"><h3>안남고 영어</h3><p class="key">노력한 만큼 점수가 빨리 오를 수 있습니다</p><div class="mix" role="img" aria-label="모의고사 약 87%, 교과서 약 13%"><span style="width:87%"></span></div><p class="mixl"><b>모의고사 약 87%</b><span>교과서 약 13%</span></p><table class="wk"><tr><td>범위</td><td>교과서 1개 과, 모의고사 28~30지문</td></tr><tr><td>변형</td><td>두 문항 중 한 문항꼴로 원문을 바꿔 냅니다</td></tr><tr><td>특징</td><td>여러 유형이 고르게 나오고, 단어 부담은 비교적 적은 편입니다</td></tr><tr><td>서술형</td><td>2문항. 주어진 단어로 문장을 만듭니다</td></tr></table></div>
+<div class="box must"><h3>안남고 영어, 이것만은 꼭</h3><ol class="st"><li><span>1</span><div><b>모의고사 지문 반복</b><p>배점의 약 87%가 모의고사입니다. 범위 지문을 여러 번 읽는 것이 가장 먼저입니다.</p></div></li><li><span>2</span><div><b>글의 결론 한 문장으로 말하기</b><p>빈칸, 요지, 요약 문제가 모두 여기서 풀립니다.</p></div></li><li><span>3</span><div><b>조건에 맞춰 영작하기</b><p>서술형 2문항은 주어진 단어와 단어 수를 지켜 써야 합니다.</p></div></li></ol></div>
+</div>
+<div data-pane="high:안남고:수학" hidden>
+<div class="box must"><h3>고등 수학, 이것만은 꼭</h3><ol class="st"><li><span>1</span><div><b>개념 안 보고 쓰기</b><p>공식과 뜻을 빈 종이에 쓸 수 있어야 문제에 쓸 수 있습니다.</p></div></li><li><span>2</span><div><b>교과서와 학교 프린트</b><p>학교 시험의 기본입니다. 한 문제도 빠뜨리지 않고 풀어야 합니다.</p></div></li><li><span>3</span><div><b>풀이 과정 쓰기</b><p>답만 맞히지 말고 과정을 끝까지 써야 실수가 줄어듭니다.</p></div></li></ol></div>
+</div>
+<div data-pane="high:*:수학" hidden>
+<div class="box"><h3>1학년 때 배우는 내용</h3><table class="wk"><tr><td>1학기</td><td>공통수학1: 다항식, 방정식과 부등식, 경우의 수, 행렬</td></tr><tr><td>2학기</td><td>공통수학2: 도형의 방정식, 집합과 명제, 함수와 그래프</td></tr></table></div>
+</div>
+<div class="box"><h3>내신은 5등급제입니다</h3><p>1등급은 상위 10%, 2등급은 상위 34%까지입니다. 10%를 조금 넘으면 바로 2등급이라 한두 문제가 중요합니다.</p></div>
+<button class="go" data-link="blog"><span class="t"><b>시험지 분석 자세히 보기</b><small>학원 블로그로 이동</small></span><i></i></button>
+<p class="src">2026년 고1 2학기 시험지를 A to Z 학원에서 분석한 결과입니다. 영어는 중간·기말, 수학은 중간고사 기준이고 비율은 배점으로 계산했습니다. 영어 범위의 지문 수는 2026년에 치른 시험 기준입니다. 출제 방식은 해마다 달라질 수 있습니다.</p>
+</section>
+<section id="win" hidden>
+<button class="back" data-to="home">← 처음으로</button>
+<h2>겨울방학 공부 가이드</h2>
+<p class="lead">학년과 과목을 골라 보세요.</p>
+<div class="seg" data-seg="win"><button aria-pressed="true">예비중1</button><button aria-pressed="false">예비고1</button></div>
+<div class="seg" data-seg="win"><button aria-pressed="true">영어</button><button aria-pressed="false">수학</button></div>
+<div data-pane="win:예비중1:영어" hidden>
+<div class="box"><h3>예비중1 영어</h3><table class="wk"><tr><td>단어</td><td>뜻만 보지 말고 철자까지 쓰기</td></tr><tr><td>문법</td><td>be동사와 일반동사부터 정확하게</td></tr><tr><td>쓰기</td><td>배운 문법으로 하루 세 문장 만들기</td></tr></table></div>
+</div>
+<div data-pane="win:예비중1:수학" hidden>
+<div class="box"><h3>예비중1 수학</h3><table class="wk"><tr><td>복습</td><td>초등 분수와 비율 계산을 빠르고 정확하게</td></tr><tr><td>예습</td><td>중1 1학기 소인수분해, 정수와 유리수, 문자와 식</td></tr><tr><td>습관</td><td>풀이를 한 줄씩 순서대로 쓰기</td></tr></table></div>
+</div>
+<div data-pane="win:예비고1:영어" hidden>
+<div class="box"><h3>예비고1 영어</h3><table class="wk"><tr><td>1월</td><td>문장 구조와 동사 찾기부터 고등 문법 한 바퀴</td></tr><tr><td>2월</td><td>고1 모의고사 지문 읽기, 단어에 반대말 함께 적기</td></tr><tr><td>배정 후</td><td>학교 교과서를 확인하고 1과 본문 먼저 보기</td></tr></table></div>
+</div>
+<div data-pane="win:예비고1:수학" hidden>
+<div class="box"><h3>예비고1 수학</h3><table class="wk"><tr><td>먼저</td><td>중3 인수분해, 이차방정식, 이차함수 복습</td></tr><tr><td>1월</td><td>공통수학1 다항식과 나머지정리</td></tr><tr><td>2월</td><td>공통수학1 방정식과 부등식, 틀린 문제 다시 풀기</td></tr></table></div>
+</div>
+<div class="box"><h3>하루 공부는 이 순서로</h3><table class="wk"><tr><td>시작</td><td>어제 외운 단어와 틀린 문제부터 확인</td></tr><tr><td>중간</td><td>수학과 영어를 매일 조금씩 둘 다 하기</td></tr><tr><td>마무리</td><td>오늘 틀린 문제에 이유 한 줄 적기</td></tr></table></div>
+</section>
+</main>
+<div class="bar"><div><a href="tel:032-221-2305">전화 문의</a><button class="n" data-link="naver">네이버 상담 예약</button></div></div>
+<div id="msg" role="status" hidden></div>
+<script>
+// 주소만 여기서 바꾸면 됩니다
+var LINKS={naver:"https://m.booking.naver.com/booking/6/bizes/1068033?theme=place&entry=pll&lang=ko&area=pll",insta:"https://www.instagram.com/a_to_z_academy0115/",blog:"https://blog.naver.com/atoz_hyoseong"};
+var $=function(s){return document.querySelectorAll(s)},msg=document.getElementById("msg"),timer;
+function show(id){if(["mid","high","win"].indexOf(id)<0)id="home";
+ ["home","mid","high","win"].forEach(function(x){document.getElementById(x).hidden=x!==id});
+ document.getElementById("top").hidden=id!=="home";window.scrollTo(0,0)}
+$("[data-to]").forEach(function(b){b.onclick=function(){var t=b.dataset.to;show(t);try{history.pushState(null,"","#"+t)}catch(e){}}});
+window.addEventListener("popstate",function(){show(location.hash.slice(1))});
+$("[data-link]").forEach(function(b){b.onclick=function(){var u=LINKS[b.dataset.link];
+ if(u){window.open(u,"_blank","noopener");return}
+ msg.textContent="아직 연결 전입니다. 주소를 넣으면 열립니다.";msg.hidden=false;clearTimeout(timer);timer=setTimeout(function(){msg.hidden=true},2500)}});
+$("[data-check]").forEach(function(box){var c=box.querySelectorAll("input"),r=box.querySelector(".res");
+ function up(){var n=0;c.forEach(function(x){n+=x.checked});
+ r.textContent=n===0?"해당하는 항목을 눌러 보세요.":n+"개 체크. "+(n===5?"준비가 잘 되어 있어요. 지금처럼만 이어 가세요.":"비어 있는 "+(5-n)+"개가 이번 겨울방학에 채울 자리예요.")}
+ c.forEach(function(x){x.onchange=up});up()});
+["mid","high","win"].forEach(function(n){var g=$('[data-seg="'+n+'"]');
+ function draw(){var v=[].map.call(g,function(x){return x.querySelector("[aria-pressed=true]").textContent});
+ $('[data-pane^="'+n+':"]').forEach(function(p){var k=p.dataset.pane.split(":");p.hidden=!((k[1]==="*"||k[1]===v[0])&&k[2]===v[1])})}
+ g.forEach(function(x){x.querySelectorAll("button").forEach(function(b){b.onclick=function(){x.querySelectorAll("button").forEach(function(c){c.setAttribute("aria-pressed",c===b)});draw()}})});draw()});
+show(location.hash.slice(1));
+</script></body></html>
