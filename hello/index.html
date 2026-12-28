@@ -57,7 +57,9 @@ input{flex:none;width:22px;height:22px;margin:3px 0 0;accent-color:#1f4e79}
 .must{border:2px solid #1f4e79}.must h3{font-size:21px;color:#1f4e79}.st b{font-size:18px}
 .st span{flex:none;width:30px;height:30px;border-radius:50%;background:#1f4e79;color:#fff;font-weight:700;font-size:16px;line-height:30px;text-align:center}
 .st p{margin:2px 0 0;font-size:16px;color:#3d4a5b}
-#mid .seg,#mid .todo{display:none}/* 중등 학교별 내용이 들어오면 이 줄 삭제 */
+.sbx .r>i{min-width:72px}.sb{flex:1;display:flex;height:26px;border-radius:7px;overflow:hidden}.sb span{display:grid;place-items:center;color:#fff;font-size:13px;font-weight:700}
+.p1{background:#1f4e79!important}.p2{background:#5f8db8!important}.sb .p2{color:#0b1622}.p3{background:#c9541c!important}.p4{background:#c3d4e6!important}.sb .p4{color:#1b2430}
+.sbx .lg u:not(:first-child){margin-left:8px}.sbx .wk td:first-child{min-width:78px}.com{font-size:22px;margin:30px 0 12px}
 .viz h4{font-size:16px;margin:18px 0 6px;color:#3d4a5b}.viz h3+h4{margin-top:4px}
 .r{display:flex;align-items:center;gap:10px;margin:6px 0}.r>i{flex:none;min-width:34px;font-style:normal;font-size:15px;color:#5b6879}.r>b{flex:none;min-width:52px;text-align:right;font-size:15px;color:#1f4e79}
 .r .mix{flex:1;display:flex}.mix em{height:100%;background:#8a97a8}.mix .hot{background:#c9541c}.mix .lt{background:#c3d4e6}.mixl .h{color:#c9541c}
@@ -79,7 +81,7 @@ input{flex:none;width:22px;height:22px;margin:3px 0 0;accent-color:#1f4e79}
 <header id="top"><div class="in"><p>인천 효성동 A to Z 학원</p><h1>졸업 축하해요!<br>새 학교 시험, 미리 준비해요</h1><p>1분이면 읽는 짧은 안내입니다.</p></div></header>
 <main>
 <section id="home">
-<button class="go main" data-to="mid"><span class="tag">중학교</span><span class="t"><b>중학교 시험, 이렇게 준비하세요</b><small>첫 시험 시기와 달라지는 평가</small></span><i></i></button>
+<button class="go main" data-to="mid"><span class="tag">중학교</span><span class="t"><b>중학교 시험, 이렇게 준비하세요</b><small>효성중 · 명현중 · 북인천여중</small></span><i></i></button>
 <button class="go main" data-to="high"><span class="tag">고등<br>학교</span><span class="t"><b>고등학교 시험, 이렇게 준비하세요</b><small>효성고 · 작전여고 · 계산여고 · 안남고</small></span><i></i></button>
 <button class="go main" data-to="win"><span class="tag">겨울<br>방학</span><span class="t"><b>겨울방학 공부 가이드</b><small>예비중1 · 예비고1, 수학과 영어</small></span><i></i></button>
 <button class="go" data-link="blog"><span class="tag">블로그</span><span class="t"><b>학원 블로그 보기</b><small>학교별 시험 이야기와 공부 방법</small></span><i></i></button>
@@ -89,29 +91,43 @@ input{flex:none;width:22px;height:22px;margin:3px 0 0;accent-color:#1f4e79}
 <section id="mid" hidden>
 <button class="back" data-to="home">← 처음으로</button>
 <h2>중학교 시험,<br>이렇게 준비하세요</h2>
-<p class="lead">예비중1 학생과 학부모님을 위한 미니 가이드</p>
+<p class="lead">학교와 과목을 골라 보세요.</p>
 <div class="seg" data-seg="mid"><button aria-pressed="true">효성중</button><button aria-pressed="false">명현중</button><button aria-pressed="false">북인천여중</button></div>
 <div class="seg" data-seg="mid"><button aria-pressed="true">영어</button><button aria-pressed="false">수학</button></div>
 <div data-pane="mid:효성중:영어" hidden>
-<div class="box todo"><h3>효성중 영어 시험</h3><p>선생님이 주신 분석 내용을 넣을 자리입니다.</p></div>
+<div class="box"><h3>효성중 영어</h3><p class="key">교과서 밖 지문도 나옵니다</p><table class="wk"><tr><td>교과서</td><td>YBM(박준언)</td></tr><tr><td>시험</td><td>객관식 25문항</td></tr><tr><td>5점 문제</td><td>5문항 중 4문항이 문법</td></tr></table></div>
+<div class="box say"><h3>효성중 시험은 이렇습니다</h3><p>이번 시험에서는 교과서에 없는 지문 3개에서 6문항이 나왔습니다. 배점으로는 22점입니다. 주제는 본문과 비슷하지만 글이 더 깁니다.</p><p>배운 내용을 생활에 적용하는 문제도 있었습니다. 본문을 외우기만 해서는 답을 고르기 어렵습니다.</p><p>문법은 옳은 문장을 고르거나 개수를 세는 방식입니다. 문장 하나하나를 판단할 수 있어야 합니다.</p></div>
+<div class="box viz sbx"><h3>시험지 한눈에 보기</h3><h4>어디서 나왔나 (배점 %)</h4><div class="r"><i>3학년 중간</i><div class="sb" role="img" aria-label="3학년 중간 본문 33%, 대화문 19%, 교과서 밖 지문 22%, 단어·문법 26%"><span class="p1" style="width:33%">33</span><span class="p2" style="width:19%">19</span><span class="p3" style="width:22%">22</span><span class="p4" style="width:26%">26</span></div></div><p class="lg"><u class="p1"></u>본문 <u class="p2"></u>대화문 <u class="p3"></u>교과서 밖 지문 <u class="p4"></u><span style="white-space:nowrap">단어·문법</span></p><h4>많이 나온 유형</h4><div class="r"><i>내용 이해</i><div class="tb"><span style="width:100%"></span></div><b>9문항</b></div><div class="r"><i>문법</i><div class="tb"><span style="width:56%"></span></div><b>5문항</b></div><div class="r"><i>빈칸</i><div class="tb"><span style="width:44%"></span></div><b>4문항</b></div><h4>이런 문제가 나옵니다</h4><table class="wk"><tr><td>생활 적용</td><td>본문에 나온 세금을 직접 계산하고, 낼 지폐와 동전 고르기</td></tr><tr><td>주소 쓰기</td><td>대화 속 조언대로 영어 주소 완성하기</td></tr><tr><td>개수 세기</td><td>여섯 문장 중 문법이 옳은 문장이 몇 개인지 고르기</td></tr></table></div>
+<div class="box must"><h3>효성중 영어, 이것만은 꼭</h3><ol class="st"><li><span>1</span><div><b>처음 보는 글 읽기</b><p>본문과 비슷한 주제의 글을 더 찾아 읽어야 합니다. 교과서 밖 지문을 만나도 당황하지 않는 연습입니다.</p></div></li><li><span>2</span><div><b>본문 내용 써먹기</b><p>외운 내용을 다른 상황에 넣어 보고, 왜 그런지 말할 수 있어야 합니다.</p></div></li><li><span>3</span><div><b>문법 문장 하나씩 판단하기</b><p>맞는 문장과 틀린 문장을 가려내고, 틀린 곳을 고쳐 써야 합니다.</p></div></li></ol></div>
+<p class="src">2026년 3학년 1학기 중간고사 1개를 분석한 결과입니다. 1학년 시험은 다를 수 있습니다.</p>
 </div>
 <div data-pane="mid:효성중:수학" hidden>
-<div class="box todo"><h3>효성중 수학 시험</h3><p>선생님이 주신 분석 내용을 넣을 자리입니다.</p></div>
+<div class="box must"><h3>중학교 수학, 이것만은 꼭</h3><ol class="st"><li><span>1</span><div><b>개념 안 보고 쓰기</b><p>뜻과 공식을 빈 종이에 쓸 수 있어야 문제에 쓸 수 있습니다.</p></div></li><li><span>2</span><div><b>교과서와 학교 프린트</b><p>학교 시험의 기본입니다. 한 문제도 빠뜨리지 않고 풀어야 합니다.</p></div></li><li><span>3</span><div><b>풀이 과정 쓰기</b><p>한 줄에 한 단계씩 써야 합니다. 늘어나는 서술형을 준비하는 방법이기도 합니다.</p></div></li></ol></div>
 </div>
 <div data-pane="mid:명현중:영어" hidden>
-<div class="box todo"><h3>명현중 영어 시험</h3><p>선생님이 주신 분석 내용을 넣을 자리입니다.</p></div>
+<div class="box"><h3>명현중 영어</h3><p class="key">긴 본문 하나로 여러 문제를 냅니다</p><table class="wk"><tr><td>교과서</td><td>지학사(송미정)</td></tr><tr><td>시험</td><td>객관식 25문항</td></tr><tr><td>5점 문제</td><td>개수 세기, 모두 고르기, 단어 배열이 많음</td></tr></table></div>
+<div class="box say"><h3>명현중 시험은 이렇습니다</h3><p>시험 범위인 본문 두 과에서 똑같이 6문항씩 나왔습니다. 세 시험 모두 그랬습니다. 한 과만 집중해서 준비하면 안 되는 학교입니다.</p><p>긴 본문 하나를 주고 내용, 빈칸, 문법, 제목을 한꺼번에 묻습니다. 2학년 기말에는 글 하나에서 6문항이 나왔습니다.</p><p>대화문도 배점의 22~30%를 차지합니다. 대화 속 단어가 알맞게 쓰였는지까지 묻기 때문에 가볍게 넘기면 안 됩니다.</p></div>
+<div class="box viz sbx"><h3>시험지 한눈에 보기</h3><h4>어디서 나왔나 (배점 %)</h4><div class="r"><i>1학년 중간</i><div class="sb" role="img" aria-label="1학년 중간 본문 47%, 대화문 25%, 단어·문법 28%"><span class="p1" style="width:47%">47</span><span class="p2" style="width:25%">25</span><span class="p4" style="width:28%">28</span></div></div><div class="r"><i>1학년 기말</i><div class="sb" role="img" aria-label="1학년 기말 본문 47%, 대화문 30%, 단어·문법 23%"><span class="p1" style="width:47%">47</span><span class="p2" style="width:30%">30</span><span class="p4" style="width:23%">23</span></div></div><div class="r"><i>2학년 기말</i><div class="sb" role="img" aria-label="2학년 기말 본문 50%, 대화문 22%, 단어·문법 28%"><span class="p1" style="width:50%">50</span><span class="p2" style="width:22%">22</span><span class="p4" style="width:28%">28</span></div></div><p class="lg"><u class="p1"></u>본문 <u class="p2"></u>대화문 <u class="p4"></u><span style="white-space:nowrap">단어·문법</span></p><h4>많이 나온 유형 (세 시험 합계)</h4><div class="r"><i>내용 이해</i><div class="tb"><span style="width:100%"></span></div><b>19문항</b></div><div class="r"><i>문법</i><div class="tb"><span style="width:74%"></span></div><b>14문항</b></div><div class="r"><i>단어·표현</i><div class="tb"><span style="width:58%"></span></div><b>11문항</b></div><h4>이런 문제가 나옵니다</h4><table class="wk"><tr><td>단어 배열</td><td>단어를 순서대로 놓아 문장을 만들고, 정해진 칸에 들어갈 단어 고르기. 매번 1문항, 5점</td></tr><tr><td>영영풀이</td><td>영어로 된 뜻풀이를 보고 단어 찾기. 매번 나옴</td></tr><tr><td>어색한 대화</td><td>짧은 대화 5개 중 어울리지 않는 것 고르기. 매번 나옴</td></tr></table></div>
+<div class="box must"><h3>명현중 영어, 이것만은 꼭</h3><ol class="st"><li><span>1</span><div><b>본문 두 과 똑같이</b><p>두 과를 같은 비중으로 보고, 지문 하나로 내용, 문법, 제목까지 답할 수 있어야 합니다.</p></div></li><li><span>2</span><div><b>단어로 문장 만들기</b><p>핵심 문장의 단어를 섞어 놓고 바른 순서로 다시 써 봐야 합니다.</p></div></li><li><span>3</span><div><b>틀린 문장 고쳐 쓰기</b><p>개수를 세는 문제는 한 문장만 헷갈려도 틀립니다. 틀린 이유까지 알아야 합니다.</p></div></li></ol></div>
+<p class="src">2026년 1학년 2학기 중간·기말, 2학년 2학기 기말을 분석한 결과입니다.</p>
 </div>
 <div data-pane="mid:명현중:수학" hidden>
-<div class="box todo"><h3>명현중 수학 시험</h3><p>선생님이 주신 분석 내용을 넣을 자리입니다.</p></div>
+<div class="box"><h3>명현중 수학</h3><p class="key">조건 하나가 정답을 바꿉니다</p><p>2026년 2학기 중간고사(1·2학년)를 풀어 보고 내린 총평입니다. 문제에 적힌 조건을 끝까지 확인하는 습관이 중요합니다.</p></div>
+<div class="box must"><h3>명현중 수학, 이것만은 꼭</h3><ol class="st"><li><span>1</span><div><b>조건에 밑줄 긋기</b><p>문제를 풀기 전에 조건을 모두 표시하고, 답을 쓰기 전에 다시 확인해야 합니다.</p></div></li><li><span>2</span><div><b>교과서와 학교 프린트</b><p>학교 시험의 기본입니다. 한 문제도 빠뜨리지 않고 풀어야 합니다.</p></div></li><li><span>3</span><div><b>풀이 과정 쓰기</b><p>한 줄에 한 단계씩 써야 합니다. 늘어나는 서술형을 준비하는 방법이기도 합니다.</p></div></li></ol></div>
 </div>
 <div data-pane="mid:북인천여중:영어" hidden>
-<div class="box todo"><h3>북인천여중 영어 시험</h3><p>선생님이 주신 분석 내용을 넣을 자리입니다.</p></div>
+<div class="box"><h3>북인천여중 영어</h3><p class="key">문법에서 점수 차이가 납니다</p><table class="wk"><tr><td>교과서</td><td>동아출판(이병민)</td></tr><tr><td>시험</td><td>객관식 25~28문항</td></tr><tr><td>문법 배점</td><td>용법 구분까지 더하면 28~39%</td></tr></table></div>
+<div class="box say"><h3>북인천여중 시험은 이렇습니다</h3><p>문법 비중이 큰 학교입니다. 1학년과 2학년 시험에서 문법 문제가 8문항씩 나왔습니다.</p><p>밑줄 5개 중 맞는 것 하나를 고르는 문제가 많습니다. 답 하나만 아는 것으로는 부족하고, 나머지 4개가 왜 틀렸는지도 알아야 풀립니다.</p><p>학년이 올라갈수록 본문이 중요해집니다. 본문 비중이 1학년 42%에서 3학년 65%까지 커졌습니다.</p></div>
+<div class="box viz sbx"><h3>시험지 한눈에 보기</h3><h4>어디서 나왔나 (배점 %)</h4><div class="r"><i>1학년 중간</i><div class="sb" role="img" aria-label="1학년 중간 본문 42%, 대화문 30%, 단어·문법 28%"><span class="p1" style="width:42%">42</span><span class="p2" style="width:30%">30</span><span class="p4" style="width:28%">28</span></div></div><div class="r"><i>2학년 기말</i><div class="sb" role="img" aria-label="2학년 기말 본문 47%, 대화문 28%, 단어·문법 25%"><span class="p1" style="width:47%">47</span><span class="p2" style="width:28%">28</span><span class="p4" style="width:25%">25</span></div></div><div class="r"><i>3학년 중간</i><div class="sb" role="img" aria-label="3학년 중간 본문 65%, 대화문 16%, 단어·문법 19%"><span class="p1" style="width:65%">65</span><span class="p2" style="width:16%">16</span><span class="p4" style="width:19%">19</span></div></div><p class="lg"><u class="p1"></u>본문 <u class="p2"></u>대화문 <u class="p4"></u><span style="white-space:nowrap">단어·문법</span></p><h4>많이 나온 유형 (세 시험 합계)</h4><div class="r"><i>문법</i><div class="tb"><span style="width:100%"></span></div><b>21문항</b></div><div class="r"><i>내용 이해</i><div class="tb"><span style="width:71%"></span></div><b>15문항</b></div><div class="r"><i>빈칸</i><div class="tb"><span style="width:71%"></span></div><b>15문항</b></div><h4>이런 문제가 나옵니다</h4><table class="wk"><tr><td>옳은 것 고르기</td><td>밑줄 5개 중 문법이 맞는 것 하나 고르기. 세 시험에서 7문항</td></tr><tr><td>짝짓기</td><td>빈칸 두세 곳에 들어갈 알맞은 형태를 한꺼번에 고르기. 매번 나옴</td></tr><tr><td>글의 흐름</td><td>문장이 들어갈 자리나 글의 순서, 어색한 부분 찾기</td></tr></table></div>
+<div class="box must"><h3>북인천여중 영어, 이것만은 꼭</h3><ol class="st"><li><span>1</span><div><b>밑줄 5개 모두 고쳐 보기</b><p>정답만 찾고 넘어가지 말고, 틀린 4개를 바르게 고쳐 써야 합니다.</p></div></li><li><span>2</span><div><b>본문 순서와 연결어</b><p>문장을 섞어 놓아도 다시 순서대로 놓을 수 있어야 합니다.</p></div></li><li><span>3</span><div><b>단어는 품사까지</b><p>뜻과 영영풀이, 품사를 함께 외워야 합니다. 예) extreme 극심한, extremely 극도로</p></div></li></ol></div>
+<p class="src">2026년 1학년 2학기 중간, 2025년 2학년 2학기 기말, 2026년 3학년 1학기 중간을 분석한 결과입니다. 2학년은 교과서가 바뀌기 전 시험입니다.</p>
 </div>
 <div data-pane="mid:북인천여중:수학" hidden>
-<div class="box todo"><h3>북인천여중 수학 시험</h3><p>선생님이 주신 분석 내용을 넣을 자리입니다.</p></div>
+<div class="box must"><h3>중학교 수학, 이것만은 꼭</h3><ol class="st"><li><span>1</span><div><b>개념 안 보고 쓰기</b><p>뜻과 공식을 빈 종이에 쓸 수 있어야 문제에 쓸 수 있습니다.</p></div></li><li><span>2</span><div><b>교과서와 학교 프린트</b><p>학교 시험의 기본입니다. 한 문제도 빠뜨리지 않고 풀어야 합니다.</p></div></li><li><span>3</span><div><b>풀이 과정 쓰기</b><p>한 줄에 한 단계씩 써야 합니다. 늘어나는 서술형을 준비하는 방법이기도 합니다.</p></div></li></ol></div>
 </div>
+<h2 class="com">예비중1이 꼭 알아 둘 것</h2>
 <div class="box"><h3>첫 시험은 보통 2학기입니다</h3><p>중1 1학기는 자유학기라 중간·기말고사를 보지 않는 학교가 대부분입니다. 그래서 1학기에 마음을 놓았다가 2학기에 처음 시험지를 받고 당황하는 경우가 많습니다.</p><p><b>1학기는 쉬는 학기가 아니라 준비하는 학기입니다.</b></p></div>
-<div class="box"><h3>2027년 중1부터 쓰는 문제가 늘어납니다</h3><div class="big"><span>40%</span><span>→</span>60%</div><p>인천시교육청은 논·서술형 평가 비중을 2027학년도 중1부터 60%로 높이고, 이후 학년을 넓혀 갈 계획입니다. 2027년 3월에 입학하는 학생들이 첫 학년입니다.</p><p>답을 고르는 연습만으로는 부족하고, 문장으로 써 보는 연습이 필요합니다.</p></div>
+<div class="box"><h3>2027년 중1부터 쓰는 문제가 늘어납니다</h3><div class="big"><span>40%</span><span>→</span>60%</div><p>인천시교육청은 논·서술형 평가 비중을 2027학년도 중1부터 60%로 높이고, 이후 학년을 넓혀 갈 계획입니다. 2027년 3월에 입학하는 학생들이 첫 학년입니다.</p><p>위에서 본 세 학교의 영어 시험은 모두 객관식이었습니다. 앞으로는 답을 고르는 연습에 더해, 문장으로 써 보는 연습이 필요합니다.</p></div>
 <div class="box"><h3>첫 시험 4주 계획</h3><table class="wk">
 <tr><td>4주 전</td><td>시험 범위 확인, 교과서 한 번 읽기</td></tr>
 <tr><td>3주 전</td><td>과목별 개념 정리, 영어 본문 단어 외우기</td></tr>
