@@ -286,4 +286,20 @@ $("[data-check]").forEach(function(box){var c=box.querySelectorAll("input"),r=bo
  $('[data-pane^="'+n+':"]').forEach(function(p){var k=p.dataset.pane.split(":");p.hidden=!((k[1]==="*"||k[1]===v[0])&&k[2]===v[1])})}
  g.forEach(function(x){x.querySelectorAll("button").forEach(function(b){b.onclick=function(){x.querySelectorAll("button").forEach(function(c){c.setAttribute("aria-pressed",c===b)});draw()}})});draw()});
 show(location.hash.slice(1));
-</script></body></html>
+</script><script>
+// 방문 통계(GoatCounter): 개인정보 없이 숫자만 셉니다. 같은 항목은 한 번 열 때 한 번만 셉니다.
+(function(){var sent={};
+ function ev(n){if(sent[n]||!window.goatcounter||!window.goatcounter.count)return;sent[n]=1;try{window.goatcounter.count({path:n,title:n,event:true})}catch(e){}}
+ var P={mid:"중학교",high:"고등학교",win:"겨울방학"},L={naver:"상담 예약",insta:"인스타",blog:"블로그"};
+ document.addEventListener("click",function(e){var t=e.target.closest&&e.target.closest("button,a");if(!t)return;
+  var d=t.dataset,g=t.closest("[data-seg]");
+  if(d.link)ev("버튼 - "+(L[d.link]||d.link));
+  else if((t.getAttribute("href")||"").indexOf("tel:")===0)ev("버튼 - 전화");
+  else if(P[d.to])ev("화면 - "+P[d.to]);
+  else if(d.pick)ev("화면 - "+(P[d.pick.split(":")[0]]||d.pick));
+  else if(g){var v=[].map.call(document.querySelectorAll('[data-seg="'+g.dataset.seg+'"]'),function(x){return x.querySelector("[aria-pressed=true]").textContent.trim()});
+   ev((g.dataset.seg==="win"?"방학 - ":"학교 - ")+v.join(" "))}
+ })})();
+</script>
+<script data-goatcounter="https://zpfhfhxc123.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+</body></html>
